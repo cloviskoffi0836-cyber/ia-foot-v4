@@ -1,7 +1,7 @@
 import streamlit as st
 import pandas as pd
 from sklearn.ensemble import RandomForestRegressor
-
+st.set_page_config(page_title="IA Foot V4", page_icon="IMG-20261223-WA0084.webp")
 st.title("⚽ IA Foot V4")
 st.write("Pronostic IA sur 5 championnats - 5256 matchs")
 
