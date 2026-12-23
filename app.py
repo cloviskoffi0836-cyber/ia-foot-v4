@@ -90,4 +90,4 @@ if st.button("PRONOSTIQUER"):
         st.write(f"**Score prédit : {round(brut_d)} - {round(brut_e)}** ({brut_d:.2f} vs {brut_e:.2f})")
         st.write(f"Forme : {forme_actuelle.get(nom_dom,0)}/15 vs {forme_actuelle.get(nom_ext,0)}/15")
         st.write("Les 2 marquent :", "OUI ✅" if brut_d > 0.8 and brut_e > 0.8 else "NON ❌")
-        st.write("+2.5 buts :", "OUI ✅" if total > 2.5 else "NON ❌", f"(total IA: {total:.2f})")
+        st.write("+2.5 buts :", "OUI ✅" if total > 3.0 else "NON ❌", f"(total IA: {total:.2f})")
